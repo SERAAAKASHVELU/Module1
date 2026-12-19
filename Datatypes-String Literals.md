@@ -17,3 +17,4 @@ print(men_stepped_on_the_moon)
 <img width="347" height="207" alt="WhatsApp Image 2026-12-19 at 9 01 20 PM" src="https://github.com/user-attachments/assets/cae0b09c-583d-45c1-b208-d9aaa1d19268" />
 
 ## Result
+Thus, the Python program to read and print a string was executed and verified successfully.
