@@ -30,3 +30,4 @@ print(f"d: {d}")
 <img width="448" height="264" alt="WhatsApp Image 2026-12-19 at 8 55 49 PM" src="https://github.com/user-attachments/assets/7aed6004-fb75-4dd1-b764-b402f9bb8164" />
 
 ## Result
+Thus, the Python program to evaluate and print the results of boolean and arithmetic expressions involving True and False was executed successfully, and the expected output was verified.
